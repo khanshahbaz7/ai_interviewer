@@ -36,16 +36,16 @@ async function Home() {
         </div>
 
         <Image
-          src="/robot.png"
+          src="/job-image.jpg"
           alt="robo-dude"
           width={400}
           height={400}
-          className="max-sm:hidden"
+          className="max-sm:hidden rounded-md"
         />
       </section>
 
       <section className="flex flex-col gap-6 mt-8">
-        <h2>Your Interviews</h2>
+        <h2 className="text-black">Your Interviews</h2>
 
         <div className="interviews-section">
           {hasPastInterviews ? (
@@ -61,13 +61,13 @@ async function Home() {
               />
             ))
           ) : (
-            <p>You haven&apos;t taken any interviews yet</p>
+            <p className="text-black">You haven&apos;t taken any interviews yet</p>
           )}
         </div>
       </section>
 
       <section className="flex flex-col gap-6 mt-8">
-        <h2>Take Interviews</h2>
+        <h2 className="text-black">Take Interviews</h2>
 
         <div className="interviews-section">
           {hasUpcomingInterviews ? (

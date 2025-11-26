@@ -303,7 +303,8 @@
 }
 
 @utility pattern {
-  @apply bg-[url('/pattern.png')] bg-top bg-no-repeat;
+  /*@apply bg-[url('/pattern.png')] bg-top bg-no-repeat;*/
+    @apply bg-white bg-top bg-no-repeat;
 }
 
 @utility blue-gradient-dark {
